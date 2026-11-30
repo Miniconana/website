@@ -1,4 +1,6 @@
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -11,13 +13,22 @@ html {
 
 #bg-video {
     position: fixed;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100vw;
     height: 100vh;
     object-fit: cover;
     z-index: -1;
     filter: brightness(0.45);
+}
+
+.jumpscare-video {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: 9999;
 }
 
 body {
@@ -308,13 +319,6 @@ h2 {
     display: block;
 }
 
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 1.25rem;
-    align-items: start;
-}
-
 .card {
     background-color: rgba(30, 41, 59, 0.88);
     backdrop-filter: blur(6px);
@@ -468,59 +472,4 @@ footer {
     color: #94a3b8;
     margin-top: 2rem;
     border-top: 1px solid #334155;
-}
-
-footer a {
-    color: #38bdf8;
-    text-decoration: none;
-}
-
-footer a:hover {
-    text-decoration: underline;
-}
-
-.music-bar {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    background-color: rgba(15, 23, 42, 0.92);
-    backdrop-filter: blur(8px);
-    border-top: 1px solid #334155;
-    padding: 0.75rem 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    z-index: 20;
-}
-
-.track-info {
-    font-weight: 600;
-    color: #38bdf8;
-    min-width: 140px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-.player-controls {
-    display: flex;
-    gap: 0.5rem;
-}
-
-.music-bar button {
-    padding: 0.45rem 0.85rem;
-    font-size: 0.9rem;
-}
-
-.progress-wrap {
-    flex: 1;
-    max-width: 360px;
-}
-
-#seekBar {
-    width: 100%;
-    accent-color: #38bdf8;
-    cursor: pointer;
 }

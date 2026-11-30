@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jared Isidoro Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <video autoplay muted loop playsinline id="bg-video">
@@ -26,12 +27,12 @@
 
     <main>
         <section id="home" class="hero">
-            <p class="eyebrow">Jared Carlo "JC" G. Isidoro Block tech - 1</p>
+            <p class="eyebrow">Jared Carlo "JC" G. Isidoro — Block Tech-1</p>
             <h1>Welcome to my website portfolio!</h1>
-            <p class="tagline">Writer | Game designer/Tester | Military &amp; MLP Enthusiast</p>
+            <p class="tagline">Writer | Game Designer/Tester | Military &amp; MLP Enthusiast</p>
             <p class="intro-copy">I hope you enjoy your visit!</p>
             <button type="button" id="actionBtn">Click Me</button>
-            <video id="jumpscareVideo" src="1124.mp4" playsinline style="display: none; position: fixed; inset: 0; width: 100vw; height: 100vh; object-fit: cover; z-index: 9999;"></video>
+            <video id="jumpscareVideo" class="jumpscare-video" src="1124.mp4" playsinline></video>
         </section>
 
         <div class="newspaper-layout container">
@@ -55,8 +56,8 @@
                 <section id="about" class="news-section">
                     <h2>About</h2>
                     <div class="bio-block">
-                        <p>This website contains the achievements, interests, and projects Jared Isidoro has done. Achievements are listed in the projects section, and the interests are listed in the about section. Built with HTML, CSS, and JavaScript, with AI assistance for structure while the content is written by Jared Isidoro.</p>
-                        <p>The following are my skills and my strengths:</p>
+                        <p>This website contains the achievements, interests, and projects Jared Isidoro has done. Achievements are listed in the projects section, and interests are listed in the about section. Built with HTML, CSS, and JavaScript, with AI assistance for structure while the content is written by Jared Isidoro.</p>
+                        <p>Here are my skills and strengths:</p>
                     </div>
 
                     <div class="about-split">
@@ -89,7 +90,7 @@
                                 <li><strong>Collaborative Owl Approach:</strong> Naturally leans toward collaboration and finding fair ground, while learning when compromise isn't the right answer.</li>
                                 <li><strong>Deep-Dive Curiosity:</strong> Able to stay locked in on focused topics, such as whale sharks, hadrosaurs, or missile systems, for multi-hour stretches.</li>
                                 <li><strong>Reframing Overthinking:</strong> Actively catching anxious assumptions, like short replies or missed invites, and replacing them with calmer perspectives.</li>
-                                <li><strong>Structure and Scheduled Breaks:</strong> Using outlines, step-by-step steps, and scheduled breaks to recover focus and relieve stress.</li>
+                                <li><strong>Structure and Scheduled Breaks:</strong> Using outlines, step-by-step plans, and scheduled breaks to recover focus and relieve stress.</li>
                             </ul>
                         </div>
                     </div>
@@ -130,34 +131,31 @@
 
                     <div id="tab-course-works" class="tab-panel" role="tabpanel" hidden>
                         <div class="grid">
-                         <div class="card">
-                                <span class="card-tag">Course Output</span>
-                                 <h3>Strengths Map</h3>
-                                 <p><a href="Strengths%20map.pdf" target="_blank" rel="noopener noreferrer">Open Strengths Map (PDF)</a></p>
-                            </div>
-
                             <div class="card">
-                          <span class="card-tag">My Career Goal</span>
-                                 <h3>Career Goal 1</h3>
-                                 <p><a href="My career goal.pdf" target="_blank" rel="noopener noreferrer">Open My career goal (PDF)</a></p>
-                                </div>
+                                <span class="card-tag">Course Output</span>
+                                <h3>Strengths Map</h3>
+                                <p><a href="Strengths%20map.pdf" target="_blank" rel="noopener noreferrer">Open Strengths Map (PDF)</a></p>
+                            </div>
                             <div class="card">
                                 <span class="card-tag">My Career Goal</span>
-                                     <h3>Career Goal 1</h3>
-                                 <p><a href="SELF-DEV GROUP 3 PPT.pdf" target="_blank" rel="noopener noreferrer">Open My career goal (group work) (PDF)</a></p>
-                                </div>
-
+                                <h3>Career Goal</h3>
+                                <p><a href="My%20career%20goal.pdf" target="_blank" rel="noopener noreferrer">Open My Career Goal (PDF)</a></p>
+                            </div>
+                            <div class="card">
+                                <span class="card-tag">My Career Goal</span>
+                                <h3>Career Goal (Group Work)</h3>
+                                <p><a href="SELF-DEV%20GROUP%203%20PPT.pdf" target="_blank" rel="noopener noreferrer">Open Career Goal Group Work (PDF)</a></p>
+                            </div>
                             <div class="card">
                                 <span class="card-tag">JC's Progress Report</span>
-                                    <h3>Career Goal 1</h3>
-                                 <p><a href="Personal Journal .pdf" target="_blank" rel="noopener noreferrer">Open My Personal Journal (PDF)</a></p>
-                                </div>
-
+                                <h3>Personal Journal</h3>
+                                <p><a href="Personal%20Journal%20.pdf" target="_blank" rel="noopener noreferrer">Open Personal Journal (PDF)</a></p>
+                            </div>
                             <div class="card">
                                 <span class="card-tag">Creative Progress Report and Tracker</span>
                                 <h3>Self-Development Plan 2: Conflict Management</h3>
-                              <p><a href="Creative Progress Report-1.pdf" target="_blank" rel="noopener noreferrer">Open My Personal Journal (PDF)</a></p>
-                                </div>
+                                <p><a href="Creative%20Progress%20Report-1.pdf" target="_blank" rel="noopener noreferrer">Open Creative Progress Report (PDF)</a></p>
+                            </div>
                         </div>
                     </div>
 
@@ -172,8 +170,8 @@
                                 <p>Participated in workshops and seminars in multimedia computing, design, and tech.</p>
                             </div>
                             <div class="card">
-                                <h3>Rockey Building competition</h3>
-                                <p>Participated and Competed in the Rockey Building competition in UP Diliman.</p>
+                                <h3>Rockey Building Competition</h3>
+                                <p>Participated and competed in the Rockey Building competition in UP Diliman.</p>
                             </div>
                         </div>
                     </div>
@@ -181,29 +179,5 @@
             </div>
         </div>
     </main>
-
-    <footer>
-        <p>Website created by Jared Carlo "JC" G. Isidoro. Background videos were sourced from Dark productions and the War thunder official youtube channel.</p>
-    </footer>
-
-    <div class="music-bar" aria-label="Music player">
-        <div class="track-info">
-            <span id="trackTitle">I will stand (BG musicvideo)</span>
-        </div>
-
-        <div class="player-controls">
-            <button type="button" id="prevBtn" aria-label="Previous track">Prev</button>
-            <button type="button" id="playPauseBtn" aria-label="Play or pause">Play</button>
-            <button type="button" id="nextBtn" aria-label="Next track">Next</button>
-        </div>
-
-        <div class="progress-wrap">
-            <input type="range" id="seekBar" value="0" min="0" max="100" step="1" aria-label="Seek">
-        </div>
-
-        <audio id="audioPlayer" preload="metadata"></audio>
-    </div>
-
-    <script src="script.js"></script>
 </body>
 </html>
