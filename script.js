@@ -32,5 +32,9 @@ tabButtons.forEach((btn) => {
             panel.hidden = !isMatch;
         });
     });
+<<<<<<< Updated upstream
 });
 
+=======
+});
+>>>>>>> Stashed changes
